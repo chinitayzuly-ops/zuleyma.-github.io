@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rutas del Encanto Salvadoreño</title>
+  <meta name="description" content="Proyecto turístico: Rutas del Encanto Salvadoreño - visión, misión, contactos e imágenes." />
+  <style>
+    :root{
+      --bg:#f7fbff;
+      --card:#ffffff;
+      --accent:#0077b6;
+      --muted:#6b7280;
+      --radius:16px;
+      --gap:18px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;line-height:1.5;}
+    .container{max-width:1000px;margin:28px auto;padding:18px;}
+    header{display:flex;align-items:center;gap:16px;background:linear-gradient(90deg,var(--accent),#023e8a);color:white;padding:18px;border-radius:12px;}
+    header img{width:70px;height:70px;object-fit:cover;border-radius:10px;box-shadow:0 6px 18px rgba(2,6,23,0.2)}
+    header h1{margin:0;font-size:1.4rem}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:var(--gap);margin-top:18px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr} header{flex-direction:column;align-items:flex-start} header img{width:100%;height:auto}}
+    .card{background:var(--card);padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    h2{margin-top:0}
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
+    .hero img{width:100%;height:220px;object-fit:cover;border-radius:12px}
+    .vision-mision{display:flex;gap:12px;margin-top:12px}
+    .vision-mision > div{flex:1;padding:12px;border-radius:12px;background:linear-gradient(180deg,#ffffff, #f3f8ff);}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+    @media (max-width:600px){.hero{grid-template-columns:1fr} .features{grid-template-columns:1fr} .vision-mision{flex-direction:column}}
+    .feature{padding:12px;border-radius:10px;background:#fff;text-align:center}
+    .contact-list{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+    .contact-item{display:flex;gap:8px;align-items:center}
+    .email{color:var(--accent);font-weight:600}
+    footer{text-align:center;color:var(--muted);margin-top:18px;font-size:0.9rem}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    .images-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    .images-row img{width:100%;height:120px;object-fit:cover;border-radius:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=60" alt="Playa El Salvador">
+      <div>
+        <h1>Rutas del Encanto Salvadoreño</h1>
+        <div style="color:rgba(255,255,255,0.9)">Festival Turístico “El Salvador te Inspira” — Turismo y cultura</div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <main>
+        <section class="card hero" aria-labelledby="sobre">
+          <div>
+            <h2 id="sobre">Sobre el proyecto</h2>
+            <p>Proyecto que promueve rutas turísticas por playas, volcanes y pueblos con tradición. Experiencias responsables que apoyan a comunidades locales.</p>
+
+            <div class="vision-mision" aria-hidden="false">
+              <div>
+                <h3>Visión</h3>
+                <p>Ser la referencia principal de turismo sostenible en El Salvador, mostrando la diversidad natural y cultural para 2030.</p>
+              </div>
+              <div>
+                <h3>Misión</h3>
+                <p>Ofrecer experiencias auténticas y seguras, conectando visitantes con comunidades locales, conservando tradiciones y la naturaleza.</p>
+              </div>
+            </div>
+
+            <h3 style="margin-top:14px">Nuestros objetivos</h3>
+            <ul>
+              <li>Fomentar el turismo interno.</li>
+              <li>Impulsar microempresas locales.</li>
+              <li>Preservar el patrimonio natural y cultural.</li>
+            </ul>
+
+            <h3>Galería</h3>
+            <div class="images-row" role="list">
+              <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=800&q=60" alt="Volcán">
+              <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=60" alt="Pueblo tradicional">
+              <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=60" alt="Comida local">
+            </div>
+
+            <h3 style="margin-top:14px">Actividades</h3>
+            <div class="features" aria-hidden="false">
+              <div class="feature"><strong>Senderismo</strong><div style="color:var(--muted)">Rutas guiadas por volcanes</div></div>
+              <div class="feature"><strong>Playas</strong><div style="color:var(--muted)">Tours y días de surf</div></div>
+              <div class="feature"><strong>Cultura</strong><div style="color:var(--muted)">Visitas a talleres artesanales</div></div>
+            </div>
+          </div>
+
+          <aside class="card" style="background:transparent;box-shadow:none;padding:0">
+            <h2>Reserva rápida</h2>
+            <p>Rellena el correo y te contactamos con opciones.</p>
+            <form action="#" onsubmit="alert('Formulario de ejemplo: copia y pega el HTML y conecta a tu backend'); return false;">
+              <label for="name">Nombre</label><br>
+              <input id="name" name="name" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6eef8"><br><br>
+              <label for="email">Email</label><br>
+              <input id="email" name="email" type="email" required style="width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #e6eef8"><br><br>
+              <button class="btn" type="submit">Enviar</button>
+            </form>
+
+            <div style="margin-top:12px" class="card">
+              <h3>Contacto</h3>
+              <div class="contact-list">
+                <div class="contact-item"><strong>Tlf:</strong> <span style="margin-left:6px">+503 7000-0000</span></div>
+                <div class="contact-item"><strong>Email:</strong> <a class="email" href="mailto:info@rutasencanto.com">info@rutasencanto.com</a></div>
+                <div class="contact-item"><strong>Oficina:</strong> <span style="margin-left:6px">San Salvador, El Salvador</span></div>
+                <div class="contact-item"><strong>Redes:</strong> <a href="#" class="btn" style="display:inline-block;margin-top:6px">Facebook</a></div>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <aside>
+        <div class="card">
+          <h2>Información rápida</h2>
+          <p><strong>Duración típica:</strong> 1–5 días</p>
+          <p><strong>Precio estimado:</strong> desde $15</p>
+          <p><strong>Idiomas:</strong> Español e Inglés</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Mapa</h3>
+          <p>Ver mapa y puntos de interés (añade un iframe de Google Maps si lo deseas).</p>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3>Correo rápido</h3>
+          <p>Escribe a: <a class="email" href="mailto:contacto@rutasencanto.com">contacto@rutasencanto.com</a></p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© 2025 Rutas del Encanto Salvadoreño • Diseño responsive para tarea escolar</p>
+    </footer>
+  </div>
+</body>
+</html>
